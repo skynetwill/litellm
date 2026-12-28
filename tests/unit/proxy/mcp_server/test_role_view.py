@@ -71,6 +71,7 @@ _NEVER_SEEN: Final = frozenset(
         "oauth_identity_binding",
         "needs_oauth_client",
         "can_add_to_toolset",
+        "awaits_client_registration",
     }
 )
 
@@ -86,6 +87,7 @@ _FILLED: Final = {
     "server_id": "server",
     "is_config": True,
     "needs_oauth_client": "github",
+    "awaits_client_registration": True,
     "server_name": "srv",
     "alias": "al",
     "description": "d",
